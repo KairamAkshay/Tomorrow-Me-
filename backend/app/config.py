@@ -28,7 +28,7 @@ class Settings(BaseSettings):
     GEMINI_API_KEY: str = ""
     AI_API_KEY: str = ""
     AI_BASE_URL: str = "https://generativelanguage.googleapis.com/v1beta/openai/"
-    AI_MODEL: str = "gemini-2.0-flash"
+    AI_MODEL: str = "gemini-3.5-flash-lite"
 
     # CORS
     CORS_ORIGINS: str = "http://localhost:3000,http://127.0.0.1:3000"
